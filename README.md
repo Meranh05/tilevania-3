@@ -13,9 +13,11 @@ Khám phá và phân tích dự án game RedRunner - một Platformer 2D mã ngu
 3. Thay đổi trọng lực: [6.0] → [12.0]
 4. Thêm level 4 
 ## Screenshots
-![Screenshot 1](screenshot/Screenshot 2026-03-24 145553.png)
-![Screenshot 2](screenshot/Screenshot 2026-03-24 145605.png)
-![Screenshot 3](screenshot/Screenshot 2026-03-24 145612.png)
+![Screenshot 1](screenshot/Screenshot%202026-03-24%20145553.png)
+
+![Screenshot 2](screenshot/Screenshot%202026-03-24%20145605.png)
+
+![Screenshot 3](screenshot/Screenshot%202026-03-24%20145612.png)
 ## Kiến thức đã học được
 1. [Điểm 1]
 2. [Điểm 2]
